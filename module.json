@@ -1,0 +1,16 @@
+{
+  "id": "holysheet-mcp",
+  "type": "module",
+  "title": "Holysheet MCP",
+  "description": "Adds HolySheet tools to Foundry MCP Bridge: file upload, module settings and flags, Holysheet Theater.",
+  "version": "0.1.0",
+  "authors": [{ "name": "Hal" }],
+  "compatibility": { "minimum": "14", "verified": "14.371", "maximum": "14" },
+  "relationships": {
+    "requires": [{ "id": "foundry-mcp-bridge", "type": "module" }]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "url": "https://github.com/HalTorns/holysheet-mcp",
+  "manifest": "https://github.com/HalTorns/holysheet-mcp/releases/latest/download/module.json",
+  "download": "https://github.com/HalTorns/holysheet-mcp/releases/latest/download/holysheet-mcp.zip"
+}
