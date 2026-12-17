@@ -3,6 +3,8 @@
  * Le pont exécute toute fonction de CONFIG.queries dans l'onglet du MJ.
  */
 
+import { watchBridge } from "./reconnect.mjs";
+
 const BRIDGE = "foundry-mcp-bridge";
 const THEATER = "holysheet-theater";
 const PROTECTED = ["core", BRIDGE, "holysheet-mcp"];
@@ -212,4 +214,5 @@ Hooks.once("ready", () => {
       return handler(data);
     };
   }
+  if (game.user.isGM) watchBridge();
 });
